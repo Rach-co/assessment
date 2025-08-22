@@ -1,0 +1,497 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.body,
+p {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+}
+
+.body,
+h2 {
+    font-family: "Concert One", sans-serif;
+    font-size: 34px;
+    font-weight: 300;
+}
+
+.body,
+h3 {
+    font-family: "Concert One", sans-serif;
+    font-size: 24px;
+    font-weight: 300;
+}
+
+.navbar-brand {
+    color: #757779;
+}
+
+.navbar-brand:hover {
+    color: #d4dadf;
+}
+
+.nav-link:hover {
+    color: #d4dadf;
+}
+
+.marquee {
+    background: url(./img/header.png)no-repeat;
+    background-size: cover;
+    background-position: 50% 50%;
+    min-height: 70vh;
+    width: 100%;
+}
+
+.marquee h1 {
+    font-family: "Concert One", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 60px;
+    padding-top: 60px;
+}
+
+.marquee p {
+    max-width: 75%;
+}
+
+
+.btn1 {
+    height: 45px;
+    width: 35%;
+    border: none;
+    outline: none;
+    background-color: #99004A;
+    font-weight: 500;
+    font-size: 17px;
+    font-family: "Concert One", sans-serif;
+    border-radius: 60px;
+    text-transform: uppercase;
+}
+
+
+
+.quote {
+    quotes: "\201C" "\201E";
+    position: relative;
+
+
+    &::before {
+        content: open-quote;
+        font-size: 140px;
+        position: absolute;
+        top: 70px;
+        left: 30px;
+        font-family: Arial, Helvetica, sans-serif;
+    }
+
+    &::after {
+        content: close-quote;
+        font-size: 150px;
+        font-weight: 800;
+        bottom: 90px;
+        position: absolute;
+        font-family: Arial, Helvetica, sans-serif;
+        padding-left: 550px;
+
+    }
+}
+
+.quote_text {
+    font-weight: 320;
+    font-size: 55px;
+    font-family: "Roboto", sans-serif;
+    line-height: 1.2;
+    padding: 80px;
+}
+
+
+.cyber {
+    font-family: "Concert One", sans-serif;
+    font-weight: 400;
+    font-size: 30px;
+}
+
+
+.cybertext {
+    font-family: "Roboto", sans-serif;
+
+}
+
+.features {
+    font-family: "Concert One", sans-serif;
+    font-weight: 400;
+    font-size: 19px;
+}
+
+.features_text {
+    font-family: "Roboto", sans-serif;
+    font-size: 16px;
+
+}
+
+.blog {
+    background-image: url(./img/banner2.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+    width: 100%;
+    background-color: #E0E5E6;
+}
+
+
+.blog_button {
+    font-family: "Concert One", sans-serif;
+    font-size: 15px;
+    color:#ffffff;
+}
+
+.blog_image {
+    display: none;
+}
+
+.features_button {
+    height: 45px;
+    width: 15%;
+    border: none;
+    outline: none;
+    background-color: #99004A;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 17px;
+    font-family: "Concert One", sans-serif;
+    border-radius: 60px;
+    padding: 5px;
+    text-transform: uppercase;
+}
+  .ebook {
+        background-color: #E0E5E6;
+
+    }
+
+.download_btn {
+    background-color: #93A6AA;
+    font-family: "Concert One", sans-serif;
+
+}
+
+.form_section {
+    background-color: #EDF1F2;
+}
+
+
+
+
+
+
+@media screen and (max-width:1440px) {
+    .features_button {
+        width: 20%;
+    }
+}
+
+@media screen and (max-width:1024px) {
+
+    .marquee {
+        min-height: 50vh;
+    }
+
+    .marquee h1 {
+        font-family: "Concert One", sans-serif;
+        font-weight: 400;
+        font-size: 40px;
+        padding: 10px;
+    }
+
+
+    .marquee p {
+        font-family: "Roboto", sans-serif;
+        padding: 10px;
+        max-width: 100%;
+
+    }
+
+    .btn1 {
+        height: 40px;
+        width: 50%;
+        border: none;
+        outline: none;
+        background-color: #99004A;
+        color: #ffffff;
+        font-weight: 400;
+        font-size: 13px;
+        font-family: "Concert One", sans-serif;
+        border-radius: 60px;
+        text-transform: uppercase;
+        margin-left: 10px;
+    }
+
+    .quote {
+        quotes: "\201C" "\201E";
+        position: relative;
+        padding-left: 20px;
+
+        &::before {
+            content: open-quote;
+            font-size: 140px;
+            position: absolute;
+            top: 55px;
+            left: 15px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        &::after {
+            content: close-quote;
+            font-size: 150px;
+            font-weight: 800;
+            bottom: 60px;
+            position: absolute;
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 350px;
+
+        }
+    }
+
+    .quote_text {
+        font-weight: 320;
+        font-size: 50px;
+        font-family: "Roboto", sans-serif;
+        line-height: 1.2;
+    }
+
+     .features_button {
+        height: 40px;
+        width: 25%;
+        border: none;
+        outline: none;
+        background-color: #99004A;
+        color: #ffffff;
+        font-weight: 400;
+        font-size: 13px;
+        font-family: "Concert One", sans-serif;
+        border-radius: 60px;
+        text-transform: uppercase;
+    }
+
+}
+
+
+
+
+
+
+
+
+
+
+@media screen and (max-width:768px) {
+
+    .marquee {
+        min-height: 60vh;
+    }
+
+    .marquee h1 {
+        font-family: "Concert One", sans-serif;
+        font-weight: 400;
+        font-size: 40px;
+        padding: 10px;
+        max-width: 80%;
+    }
+
+
+    .marquee p {
+        font-family: "Roboto", sans-serif;
+        padding: 10px;
+        max-width: 70%;
+
+    }
+
+    .btn1 {
+        height: 40px;
+        width: 50%;
+        border: none;
+        outline: none;
+        background-color: #99004A;
+        color: #ffffff;
+        font-weight: 400;
+        font-size: 13px;
+        font-family: "Concert One", sans-serif;
+        border-radius: 60px;
+        text-transform: uppercase;
+        margin-left: 10px;
+    }
+
+    .quote {
+        quotes: "\201C" "\201E";
+        position: relative;
+        padding-left: 20px;
+
+        &::before {
+            content: open-quote;
+            font-size: 120px;
+            position: absolute;
+            top: 55px;
+            left: 10px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        &::after {
+            content: close-quote;
+            font-size: 120px;
+            font-weight: 800;
+            bottom: 40px;
+            position: absolute;
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 275px;
+
+        }
+    }
+
+    .quote_text {
+        font-weight: 320;
+        font-size: 30px;
+        font-family: "Roboto", sans-serif;
+        line-height: 1.2;
+    }
+
+    .video_frame {
+        width: 550px;
+        height: 400px;
+    }
+
+    .features_button {
+        height: 40px;
+        width: 30%;
+        border: none;
+        outline: none;
+        background-color: #99004A;
+        color: #ffffff;
+        font-weight: 400;
+        font-size: 13px;
+        font-family: "Concert One", sans-serif;
+        border-radius: 60px;
+        text-transform: uppercase;
+        margin-left: 10px;
+    }
+   .blog {
+    background-image: none;
+    height: unset;
+}
+
+.blog_image {
+   display: block;
+        height: 200px;
+        width: 100%;
+        object-fit: cover;
+        margin-top: 20px;
+}
+
+
+}
+
+
+
+@media screen and (max-width:475px) {
+    .marquee {
+        background: url(./img/header-mobile.png)no-repeat;
+        background-position: center;
+        width: 100%;
+        background-position: 70% 30%;
+    }
+
+
+    .marquee h1 {
+        font-family: "Concert One", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        font-size: 36px;
+        padding: 10px;
+        max-width: 100%;
+    }
+
+
+    .marquee p {
+        font-family: "Roboto", sans-serif;
+        padding: 10px;
+        max-width: 90%;
+
+    }
+
+    .btn1 {
+        height: 40px;
+        width: 50%;
+        border: none;
+        outline: none;
+        background-color: #99004A;
+        color: #ffffff;
+        font-weight: 400;
+        font-size: 13px;
+        font-family: "Concert One", sans-serif;
+        border-radius: 60px;
+        text-transform: uppercase;
+        margin-left: 10px;
+    }
+
+
+
+    .quote {
+        quotes: "\201C" "\201E";
+        position: relative;
+        padding-left: 10px;
+
+        &::before {
+            content: open-quote;
+            font-size: 60px;
+            position: absolute;
+            top: 50px;
+            left: 40px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        &::after {
+            content: close-quote;
+            font-size: 60px;
+            font-weight: 800;
+            bottom: 60px;
+            position: absolute;
+            font-family: Arial, Helvetica, sans-serif;
+            padding-left: 135px;
+
+        }
+    }
+
+    .quote_text {
+        font-weight: 320;
+        font-size: 20px;
+        line-height: 1.2;
+        padding: 60px;
+    }
+
+    .video_frame {
+        width: 320px;
+        height: 300px;
+    }
+
+
+    .features_button {
+        height: 40px;
+        width: 70%;
+        border: none;
+        outline: none;
+        background-color: #99004A;
+        color: #ffffff;
+        font-weight: 400;
+        font-size: 13px;
+        font-family: "Concert One", sans-serif;
+        border-radius: 60px;
+        text-transform: uppercase;
+        margin-left: 10px;
+    }
+
+    .help_text {
+        text-align: center;
+    }
+
+
+}
